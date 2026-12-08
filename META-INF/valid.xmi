@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classroom:Greenhouse
+    xmi:version="2.0"
+    xmlns:xmi="http://www.omg.org/XMI"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:classroom="http://www.hacettepe.edu.tr/cmp453/group05/classroom"
+    xsi:schemaLocation="http://www.hacettepe.edu.tr/cmp453/group05/classroom ../model/classroom.ecore">
+  <zones Name="Zone A">
+    <soil criticalMoisture="50.0"
+        TargetMoissure="60.0"/>
+  </zones>
+  <zones Name="ZB">
+    <soil Type="Sandy"
+        criticalMoisture="20.0"
+        TargetMoissure="50.0"/>
+  </zones>
+</classroom:Greenhouse>
