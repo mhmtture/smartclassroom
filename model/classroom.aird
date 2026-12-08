@@ -5,6 +5,8 @@
     <semanticResources>classroom.genmodel</semanticResources>
     <semanticResources>../META-INF/valid.xmi</semanticResources>
     <semanticResources>../examples/invalid.xmi</semanticResources>
+    <semanticResources>../.metadata/.plugins/org.eclipse.e4.workbench/workbench.xmi</semanticResources>
+    <semanticResources>../.metadata/.plugins/org.eclipse.oomph.setup/workspace.setup</semanticResources>
     <ownedViews xmi:type="viewpoint:DView" uid="_F1U9sPJvEfGCne3uAvB4ww">
       <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']"/>
       <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_F1jnMPJvEfGCne3uAvB4ww" name="classroom" repPath="#_F1gj4PJvEfGCne3uAvB4ww" changeId="1796729339193">
