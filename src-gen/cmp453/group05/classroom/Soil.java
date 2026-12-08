@@ -99,7 +99,7 @@ public interface Soil extends EObject {
 	/**
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @model annotation="http://www.eclipse.org/emf/2002/Ecore/OCL/Pivot body='criticalMoisture &lt; TargetMoissure'"
+	 * @model annotation="http://www.eclipse.org/emf/2002/Ecore/OCL/Pivot body='criticalMoisture &gt; TargetMoissure'"
 	 * @generated
 	 */
 	boolean CriticalBelowTarget(DiagnosticChain diagnostics, Map<Object, Object> context);

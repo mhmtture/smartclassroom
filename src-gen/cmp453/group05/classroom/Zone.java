@@ -1,5 +1,5 @@
- /**
- */
+/**
+*/
 package cmp453.group05.classroom;
 
 import org.eclipse.emf.ecore.EObject;

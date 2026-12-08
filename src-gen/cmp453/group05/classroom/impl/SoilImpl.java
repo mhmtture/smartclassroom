@@ -25,9 +25,8 @@ import org.eclipse.ocl.pivot.evaluation.Executor;
 
 import org.eclipse.ocl.pivot.ids.TypeId;
 
+import org.eclipse.ocl.pivot.library.oclany.OclComparableGreaterThanOperation;
 import org.eclipse.ocl.pivot.library.oclany.OclComparableLessThanEqualOperation;
-import org.eclipse.ocl.pivot.library.oclany.OclComparableLessThanOperation;
-
 import org.eclipse.ocl.pivot.library.string.CGStringGetSeverityOperation;
 import org.eclipse.ocl.pivot.library.string.CGStringLogDiagnosticOperation;
 
@@ -220,7 +219,7 @@ public class SoilImpl extends MinimalEObjectImpl.Container implements Soil {
 			 *     if severity <= 0
 			 *     then true
 			 *     else
-			 *       let result : Boolean[1] = criticalMoisture < TargetMoissure
+			 *       let result : Boolean[1] = criticalMoisture > TargetMoissure
 			 *       in
 			 *         constraintName.logDiagnostic(self, null, diagnostics, context, null, severity, result, 0)
 			 *     endif
@@ -238,7 +237,7 @@ public class SoilImpl extends MinimalEObjectImpl.Container implements Soil {
 				final /*@NonInvalid*/ RealValue BOXED_criticalMoisture = ValueUtil.realValueOf(criticalMoisture);
 				final /*@NonInvalid*/ double TargetMoissure = this.getTargetMoissure();
 				final /*@NonInvalid*/ RealValue BOXED_TargetMoissure = ValueUtil.realValueOf(TargetMoissure);
-				final /*@NonInvalid*/ boolean result = OclComparableLessThanOperation.INSTANCE
+				final /*@NonInvalid*/ boolean result = OclComparableGreaterThanOperation.INSTANCE
 						.evaluate(executor, BOXED_criticalMoisture, BOXED_TargetMoissure).booleanValue();
 				final /*@NonInvalid*/ boolean logDiagnostic = CGStringLogDiagnosticOperation.INSTANCE
 						.evaluate(executor, TypeId.BOOLEAN, constraintName, this, (Object) null, diagnostics, context,

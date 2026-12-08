@@ -386,7 +386,7 @@ public class ClassroomPackageImpl extends EPackageImpl implements ClassroomPacka
 	protected void createPivotAnnotations() {
 		String source = "http://www.eclipse.org/emf/2002/Ecore/OCL/Pivot";
 		addAnnotation(getSoil__CriticalBelowTarget__DiagnosticChain_Map(), source,
-				new String[] { "body", "criticalMoisture < TargetMoissure" });
+				new String[] { "body", "criticalMoisture > TargetMoissure" });
 	}
 
 } //ClassroomPackageImpl
